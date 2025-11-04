@@ -8,5 +8,17 @@
  * @author Nuel
  */
 public class Vertex {
+    char label;
+    boolean flagVisited;
     
+    public Vertex(char label){
+        this.label = label;
+    }
+    
+    public void setLabel(char label){
+        this.label = label;
+    }
+    public char getLabel(){
+        return label;
+    }
 }
